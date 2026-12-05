@@ -5,7 +5,7 @@ importance: 4
 urgency: 3
 area: "[[Career]]"
 tags: [mission-map, heading, nightly]
-review_date: 2026-12-04
+review_date: 2026-12-05
 ---
 
 # Mission heading
@@ -17,7 +17,7 @@ Nightly rewrite (20:00 local). Numbers from `mission-map-graph`. Does not silent
 Send the strongest prepared applications, one at a time. queue open. Also: Recent and older applications waiting - reply the same day only if they write — no nudge.
 
 
-**Updated:** 2026-12-04T20:06:02+0100  
+**Updated:** 2026-12-05T20:04:23+0100  
 **On the path?** **on-path**
 
 | | |
@@ -29,7 +29,7 @@ Send the strongest prepared applications, one at a time. queue open. Also: Recen
 | **Longest remaining chain** | 6.038333 weeks (kernel; not a destiny date) |
 | **Change since last snapshot** | 0.000000 |
 
-| **This tick did** | Answered the new inbound lead with call times; one application closed |
+| **This tick did** | No new replies today; the inbound lead is still waiting on the other side |
 | **Named Do (still)** | Send the strongest prepared applications, one at a time |
 
 This week's act is on the path to a start date.
