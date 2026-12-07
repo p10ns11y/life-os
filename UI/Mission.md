@@ -5,7 +5,7 @@ importance: 4
 urgency: 3
 area: "[[Career]]"
 tags: [mission-map, heading, nightly]
-review_date: 2026-12-05
+review_date: 2026-12-07
 ---
 
 # Mission heading
@@ -17,7 +17,7 @@ Nightly rewrite (20:00 local). Numbers from `mission-map-graph`. Does not silent
 Send the strongest prepared applications, one at a time. queue open. Also: Recent and older applications waiting - reply the same day only if they write — no nudge.
 
 
-**Updated:** 2026-12-05T20:04:23+0100  
+**Updated:** 2026-12-07T20:05:32+0100  
 **On the path?** **on-path**
 
 | | |
@@ -41,7 +41,7 @@ Reply the same day when a live process writes with next steps. Do not chase afte
 
 ## How long (Sweden rounds)
 
-Early December. The new inbound lead was answered with call times. One more application closed. No interviews yet; prepared applications still queued.
+Early December. The inbound lead has not picked a call time yet. A few more applications prepared. No interviews yet; prepared applications still queued.
 
 ## Stages
 
