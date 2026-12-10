@@ -5,7 +5,7 @@ importance: 4
 urgency: 3
 area: "[[Career]]"
 tags: [mission-map, heading, nightly]
-review_date: 2026-12-09
+review_date: 2026-12-10
 ---
 
 # Mission heading
@@ -17,7 +17,7 @@ Nightly rewrite (20:00 local). Numbers from `mission-map-graph`. Does not silent
 Send the strongest prepared applications, one at a time. queue open. Also: Recent and older applications waiting - reply the same day only if they write — no nudge.
 
 
-**Updated:** 2026-12-09T20:09:32+0100  
+**Updated:** 2026-12-10T20:03:55+0100  
 **On the path?** **on-path**
 
 | | |
@@ -29,7 +29,7 @@ Send the strongest prepared applications, one at a time. queue open. Also: Recen
 | **Longest remaining chain** | 6.038333 weeks (kernel; not a destiny date) |
 | **Change since last snapshot** | 0.000000 |
 
-| **This tick did** | No new replies today; a few more applications prepared |
+| **This tick did** | No new replies today; the inbound lead went quiet for a week; a few more applications prepared |
 | **Named Do (still)** | Send the strongest prepared applications, one at a time |
 
 This week's act is on the path to a start date.
@@ -41,7 +41,7 @@ Reply the same day when a live process writes with next steps. Do not chase afte
 
 ## How long (Sweden rounds)
 
-Early December. The inbound lead has not picked a call time; all offered times have passed. A few more applications prepared. No interviews yet; prepared applications still queued.
+Early December. The inbound lead has been silent for a week after call times were offered; one short nudge or let it go. A few more applications prepared. No interviews yet; prepared applications still queued.
 
 ## Stages
 
@@ -54,7 +54,7 @@ Plain language. No S0/S1 codes. Emails are local-only.
 | Take-home sent a day early, code shared | already done | done | this week |
 | The live process closed after the take-home; the team chose another profile | already done | done | this week |
 | Send the strongest prepared applications, one at a time | do now | queue open | — |
-| A contract recruiter owes details; the new founding-engineer lead was offered call times and owes a reply; other first screens still pending | waiting on them | — | — |
+| A contract recruiter owes details; the new founding-engineer lead has been silent a week after call times were offered; other first screens still pending | waiting on them | — | — |
 | Offer and start | waiting on them | — | — |
 | The remaining 1 Oct application closed at the first screen | already done | done | this week |
 | Recent and older applications waiting - reply the same day only if they write | waiting on them | no nudge | — |
@@ -77,7 +77,7 @@ flowchart TB
   S4["Take-home sent a day early, code shared (already done)"]
   S4b["The live process closed after the take-home; the team chose another profile (already done)"]
   S7["Send the strongest prepared applications, one at a time (do now)"]
-  S8["A contract recruiter owes details; the new founding-engineer lead was offered call times and owes a reply; other first screens still pending (waiting on them)"]
+  S8["A contract recruiter owes details; the new founding-engineer lead has been silent a week after call times were offered; other first screens still pending (waiting on them)"]
   S5["Offer and start (waiting on them)"]
   S6["The remaining 1 Oct application closed at the first screen (already done)"]
   S1["Recent and older applications waiting - reply the same day only if they write (waiting on them)"]
